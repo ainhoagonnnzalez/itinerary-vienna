@@ -1,0 +1,26 @@
+:root {
+  --color-fir: #1f3a2e;
+  --color-burgundy: #6b1e2e;
+  --color-cream: #f7f1e6;
+  --color-gold: #c9a45c;
+  --color-ink: #2a2522;
+  --color-paper: #fffdf8;
+  --color-done: #5e564f;
+
+  --font-display: "Archivo", "Arial Narrow", sans-serif;
+  --font-serif: "Cormorant Garamond", "Palatino Linotype", Palatino, serif;
+  --font-sans: "Inter", "Helvetica Neue", Arial, sans-serif;
+
+  --space-2xs: 0.25rem;
+  --space-xs: 0.5rem;
+  --space-sm: 0.75rem;
+  --space-md: 1rem;
+  --space-lg: 1.5rem;
+  --space-xl: 2.25rem;
+  --space-2xl: 3.5rem;
+
+  --shadow-soft: 0 16px 40px rgba(42, 37, 34, 0.07);
+  --line: rgba(201, 164, 92, 0.55);
+
+  color-scheme: light;
+}

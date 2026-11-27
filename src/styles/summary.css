@@ -1,0 +1,91 @@
+.summary {
+  margin-top: var(--space-xl);
+}
+
+.summary-grid {
+  display: grid;
+  gap: var(--space-md);
+}
+
+.summary-card {
+  padding: 1.15rem 1.05rem 1.2rem;
+  background: var(--color-paper);
+  border: 1px solid var(--line);
+  box-shadow: var(--shadow-soft);
+}
+
+.summary-card h3 {
+  margin: 0 0 var(--space-sm);
+  color: var(--color-fir);
+  font-size: 1.05rem;
+  letter-spacing: 0.08em;
+  line-height: 1.25;
+}
+
+.flight-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.flight + .flight {
+  margin-top: 0.95rem;
+  padding-top: 0.95rem;
+  border-top: 1px solid var(--line);
+}
+
+.flight-when {
+  color: var(--color-ink);
+  font-size: 0.95rem;
+}
+
+.flight-route {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem 0.55rem;
+  align-items: baseline;
+  margin-top: 0.2rem;
+  font-family: var(--font-serif);
+  font-size: 1.55rem;
+  line-height: 1.2;
+}
+
+.arrow {
+  color: var(--color-gold);
+}
+
+.flight-meta,
+.quiet,
+.hotel-address {
+  margin-top: 0.35rem;
+}
+
+.hotel-name {
+  font-family: var(--font-serif);
+  font-size: 1.25rem;
+  line-height: 1.25;
+}
+
+@media (min-width: 760px) {
+  .summary-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .summary-card.flights {
+    grid-column: 1 / -1;
+  }
+
+  .flight-list {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0 1.5rem;
+  }
+
+  .flight + .flight {
+    margin-top: 0;
+    padding-top: 0;
+    padding-left: 1.5rem;
+    border-top: 0;
+    border-left: 1px solid var(--line);
+  }
+}
